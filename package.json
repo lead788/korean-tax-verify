@@ -1,6 +1,6 @@
 {
   "name": "korean-tax-verify",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "세금 증명서 원본, 전자세금계산서 발급 사실, 등기·증명서 발급확인번호를 확인하는 Node.js 라이브러리 | Verify the authenticity of tax certificates, tax invoice issuance and registry certificate numbers.",
   "keywords": [
     "korean",
