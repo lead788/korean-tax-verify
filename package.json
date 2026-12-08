@@ -1,0 +1,53 @@
+{
+  "name": "korean-tax-verify",
+  "version": "1.0.0",
+  "description": "세금 증명서 원본, 전자세금계산서 발급 사실, 등기·증명서 발급확인번호를 확인하는 Node.js 라이브러리 | Verify the authenticity of tax certificates, tax invoice issuance and registry certificate numbers.",
+  "keywords": [
+    "korean",
+    "korea",
+    "certificate-verify",
+    "tax-invoice-check",
+    "document-authenticity",
+    "증명서진위확인",
+    "세금계산서발급확인",
+    "발급확인번호",
+    "서류위조확인",
+    "원본확인",
+    "제출서류검증",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/tax_cert_verify?utm_source=npm&utm_medium=lib&utm_campaign=korean-tax-verify",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-tax-verify.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-tax-verify/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
